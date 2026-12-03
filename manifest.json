@@ -20,6 +20,11 @@
       "name": "studio-audio-verifying",
       "path": "skills/studio-audio-verifying/SKILL.md",
       "description": "Verify and improve spoken audio for publishable podcasts and videos."
+    },
+    {
+      "name": "icelab-video-search",
+      "path": "skills/icelab-video-search/SKILL.md",
+      "description": "Set up Ice Lab video search, safely upload media, inspect timestamped results and retrieve clips."
     }
   ]
 }
