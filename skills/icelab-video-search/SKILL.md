@@ -7,6 +7,18 @@ description: Set up Ice Lab credentials, upload videos, search timestamped momen
 
 Read https://docs.icelab.sh/llms.txt and the linked upload, search and credits pages before operating. The API base is `https://api.icelab.sh/api/v1`. Check endpoint availability with the free `GET /indexes` request. A missing endpoint is a blocker, never a reason to try a paid request as a health check.
 
+## Choose the environment
+
+Before the first request, confirm production, local or staging. Use the user's
+explicitly selected `ICELAB_API_BASE`; never send a test credential or local
+video to production just because it is the default in an example. Production
+is `https://api.icelab.sh/api/v1`; local development is commonly
+`http://localhost:8081/api/v1`. Ask the owning service for a verified staging
+URL rather than guessing one. Keep the configured API origin fixed while
+following pagination or result links, and do not follow authentication redirects
+to another host. Then read the canonical public guide at
+https://docs.icelab.sh/docs/agent-setup for the current setup contract.
+
 ## Credentials
 
 Use a shell on the machine holding the media. If you have no shell or file access, say so. Prefer the user's existing secret manager or OS keychain and inject the credential at runtime as `ICELAB_API_KEY`. Never print it, put it in a URL, a project file, shell profile, history, logs or a public artifact. Do not ask for a key in ordinary chat if the environment has a secure credential flow.
