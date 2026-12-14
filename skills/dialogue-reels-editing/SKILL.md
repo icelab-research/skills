@@ -12,87 +12,41 @@ metadata:
   short-description: Edit synced multi-speaker dialogue reels
 ---
 
-# Dialogue Reels Editing
+# Dialogue reels editing
 
-## Contract
+Edit compact podcast and interview shorts without changing meaning, emotional cadence, lip-sync, or speaker identity. Preserve an untouched source and a versioned editable timeline. Do not generate or warp mouths to repair sync. **Every short must be under 1 GB.** Preserve original-media quality, measure each finished file, and verify studio-quality audio under the editing standard's fidelity requirements.
 
-- Removes true dead air and non-semantic filler without changing the speaker's meaning or emotional cadence.
-- Keeps dialogue and visible lips aligned after every ripple, trim, retime, and speaker switch.
-- Shows the active speaker by default and uses reaction shots or split screen only with editorial intent.
-- Delivers complete, contextual, editable captions and clean platform-ready audio.
-- Uses memes, reaction inserts, percussion, and special effects only when they clarify or strengthen a specific beat.
-- Records the source URL and usage rights for every third-party visual or sound asset.
-- Preserves an untouched source timeline plus a versioned editable short timeline.
-- Records source timestamps and every intentional mute, beep, omission, or unresolved uncertainty.
+## Load guidance for the current task
 
-## Phases
+- For cutting and delivery, read [the editing standard](references/dialogue-reels-standard.md). It owns thresholds, sync diagnosis, speaker selection, captions, audio, framing, final QA, and [source fidelity and clip size](references/dialogue-reels-standard.md#15-source-fidelity-and-clip-size).
+- Before choosing a clip, read [organic reach](references/organic-reach-playbook.md). Reuse an existing candidate card if it covers the same decisions; do not repeat selection for an approved edit.
+- When using web screenshots or other overlays, read [web overlays](references/web-overlays.md). Place editable overlays above the running original video and preserve continuous synchronized dialogue.
+- For platform tests, publishing, or analytics, read [publication and learning](references/publication-learning.md).
+- Apply the show's brand skill or style guide when available. Load detailed audio repair guidance for observed problems.
 
-1. **Protect the source.** Duplicate the source timeline, add the episode/clip/version to its name, and save a project checkpoint before editing.
-2. **Audit the media.** Confirm frame rate, sample rate, available camera angles, isolated microphones, source timecode, channel mapping, and the authoritative dialogue track. Establish a known sync anchor before any structural edit.
-3. **Build the dialogue map.** Transcribe with word timestamps, identify speakers, mark overlaps, and treat diarization as a draft until audio and visible mouth movement agree.
-4. **Form a retention hypothesis.** Before cutting, fill the candidate card in `references/organic-reach-playbook.md`: identify the cold viewer, the single promise, the first-frame visual, the first spoken line, the payoff, and why someone would finish, share, save, or watch the full episode. Draft several truthful hooks before choosing one.
-5. **Choose a complete story.** Select a hook, setup, development, payoff, and clean exit. Record the original source range before cutting.
-6. **Remove dead air.** Remove only silence that adds no meaning. Preserve natural breaths, comedic timing, hesitation with intent, and short room-tone handles.
-7. **Remove filler carefully.** Remove standalone `um`, `uh`, `mhm`, `hmm`, repeated starts, and verbal debris only when the sentence remains natural and semantically unchanged.
-8. **Repair every edit.** Ripple linked picture, dialogue, captions, overlays, and sound design together. Cover jump cuts with a motivated angle change, punch-in, reaction, or B-roll—not an arbitrary transition.
-9. **Verify A/V sync.** Re-check the sync anchor from the audit at the beginning/middle/end, then inspect every dialogue edit and speaker switch at normal speed.
-10. **Cut the active speaker.** Show the person speaking by default. Use split screen for genuine overlap and brief reaction shots only when they add information or humor.
-11. **Source purposeful meme inserts.** Search for contextually relevant, legally reusable reactions or create an original branded meme. Record the source URL, creator, license, and exact usage timestamp before importing it.
-12. **Add selective sound design.** Use a drum hit, rimshot, radio click, tape stop, riser, or other effect only on a clear joke, reveal, transition, or emphasis beat. Keep it under dialogue and preserve an effect-free version.
-13. **Polish dialogue to studio quality.** Repair source problems first, then de-hum, denoise, EQ, de-ess, control dynamics, and normalize loudness conservatively. Compare against the untreated track for artifacts.
-14. **Correct captions.** Compare each caption with approximately 20 seconds before and after, fix names and technical terms, and ensure timing follows the edited audio rather than the original transcript. If the design uses a subtitle box, keep its background on one continuous layer for the whole reel; time only the words to speech. Check gaps, cuts, and the first and final frames for flicker.
-15. **Apply branding.** If the show has a brand skill or style guide, use it for covers, episode labels, type, caption styling, motion, and safe zones.
-16. **Plan a platform test.** Export one core edit, vary one hypothesis at a time, and record any published variant in the playbook's publication ledger when posting and analytics are in scope. Compare only with similar posts on the same account and platform. Instagram Trial Reels may be used for eligible accounts. Never promise virality.
-17. **Run final QA.** Watch once for story, once for picture/speaker choice, once for audio and lip-sync, and once for captions and platform framing.
-18. **Deliver.** Provide the editable timeline, caption file, clean master, publish render, cover still, source timestamps, asset credits, and an edit/marker manifest.
+## Workflow
 
-## Output Format
+1. Duplicate and name the timeline with episode, clip, and version. Save a checkpoint. Audit frame/sample rates, source timecode, channels, cameras, and authoritative dialogue. Establish a known sync anchor.
+2. Transcribe with word timestamps, identify speakers, and mark overlaps. Treat diarization as provisional until audio and visible mouth movement agree.
+3. Record a candidate card with the cold viewer, promise, first frame, first spoken line, payoff, original source range, and reason to finish, share, save, or watch the episode. Draft several truthful hooks before choosing. Build a complete hook, setup, development, payoff, and exit.
+4. Remove only dead air and non-semantic fillers. Preserve natural breaths, intentional hesitation, comedic timing, and room-tone handles. Apply the standard's contextual filler decisions unless the invoking workflow explicitly requires stricter removal.
+5. Ripple linked picture, dialogue, captions, overlays, and effects together. Repair joins with a motivated angle, punch-in, reaction, or B-roll. Keep the active speaker visible by default. Use split screen for genuine overlap and reactions only with editorial intent.
+6. Add memes, reactions, percussion, and effects only to strengthen a specific beat. Confirm reuse rights before import and record source URL, creator, license, and usage timestamps. Create an original branded reaction when rights are unclear. Keep an effect-free version.
+7. Repair source defects before proportionate audio processing. Follow the standard's cleanup order and source-specific stages. Compare level-matched untreated and processed audio for artifacts.
+8. Build complete editable captions from the edited dialogue. Check surrounding context, technical names, and speech timing. Keep a subtitle box and speaker tag on continuous separate layers while only words change; inspect gaps, cuts, and endpoints for flicker.
+9. Recheck sync at the audit anchor, beginning, middle, end, every dialogue edit, and speaker switch at normal speed. Run the standard's separate story, picture, sync/audio, caption, and delivery QA passes on the actual export. Fix missing media, sound, black frames, gaps, or framing failures before delivery.
+10. Plan one core export and vary one hypothesis at a time for any platform test. Never promise virality. Record publication variants only when posting and analytics are in scope.
 
-Every short should include a manifest with:
+## Delivery
 
-- episode, clip title, source in/out, edited duration, frame rate, and aspect ratio
-- hook, setup, payoff, and final line
-- the pre-edit candidate card, hook variants considered, chosen retention hypothesis, and platform test plan
-- removed silence and fillers, including any ambiguous removals intentionally preserved
-- authoritative audio track and measured sync correction
-- speaker-switch timestamps and any intentional reaction shots
-- caption file and technical-name corrections
-- audio processing and target loudness
-- meme/overlay and sound-effect timestamps, source URLs, creators, and licenses
-- cover/timeline/publish paths and validation results
+Provide the editable timeline, caption file, clean master, publish render, cover still, and manifest containing:
 
-See `references/dialogue-reels-standard.md` for thresholds, decision rules, and the QA checklist.
+- Episode, clip title, source in/out, output duration, frame rate, and aspect ratio.
+- Hook, setup, payoff, final line, candidate card, considered hooks, chosen retention hypothesis, and platform test plan.
+- Removed silence/fillers, ambiguous removals preserved, and every intentional mute, beep, omission, or unresolved uncertainty.
+- Original-media provenance and source/output video specifications, codec/container and exact file size in bytes, and source-to-export visual comparison.
+- Authoritative audio, measured sync correction, processing, loudness target, and actual-export studio-audio listening status.
+- Speaker switches, intentional reactions, caption corrections, and asset credits with output timestamps and rights.
+- Deliverable paths and checks actually performed, including any pending review.
 
-## Anti-Patterns
-
-- Do not delete every pause or filler mechanically; natural cadence is part of the performance.
-- Do not use audio diarization alone to decide which camera is visible.
-- Do not move audio independently after picture is cut unless the offset is measured and documented.
-- Do not fix sync by generating or warping a person's mouth.
-- Do not leave silent holes, missing audio chunks, black frames, vertical gaps, or empty timeline space.
-- Do not cover a bad cut with random B-roll that changes the meaning.
-- Do not paste a meme over a speaker merely because there is empty space; it must land on a specific idea or reaction.
-- Do not download or publish an unlicensed meme, GIF, song, or sound effect when the rights are unclear.
-- Do not let a drum hit, laugh cue, or effect mask speech or turn every sentence into a punchline.
-- Do not label aggressive denoise or flattened dynamics as studio quality.
-- Do not burn captions into the only editable master.
-- Do not attach a persistent subtitle box to individual word cues so it disappears between them.
-- Do not claim sync is correct without checking visible speech at multiple points.
-- Do not promise or imply guaranteed virality; document the hypothesis and let retention, completion, shares, saves, and follow-through decide.
-- Do not place a multi-second logo or cover card before the first useful spoken or visual beat.
-- Do not chase a trend that weakens the clip's topic, voice, or audience fit.
-
-## Tools Used
-
-- **DaVinci Resolve:** reversible timeline editing, linked ripple cuts, active-speaker switching, captions, Fairlight cleanup, and export.
-- **FFmpeg/ffprobe:** media inspection, silence proposals, loudness measurement, proxies, and technical validation.
-- **Transcription:** word-level timing and caption draft generation.
-- **Speaker diarization:** provisional speaker segmentation, never the only source of truth.
-- **Visual mouth-activity checking:** validation of active speaker and lip-sync at uncertain switches.
-- **Web search and licensed libraries:** discovery of contextually relevant reusable memes and sound effects with recorded provenance.
-
-## References
-
-- `references/dialogue-reels-standard.md` — editorial decisions, sync method, active-speaker rules, captions, audio, and QA.
-- `references/organic-reach-playbook.md` — candidate card, hook and retention guidance, and a publication ledger. Read it before selecting clips and when posting or assessing reach is in scope.
-- `scripts/reels_preflight.sh` — read-only media and silence preflight.
+Use [reels_preflight.sh](scripts/reels_preflight.sh) for read-only media inspection, silence proposals, and loudness measurements. Proposals and metrics do not replace contextual playback.

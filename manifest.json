@@ -25,6 +25,41 @@
       "name": "icelab-video-search",
       "path": "skills/icelab-video-search/SKILL.md",
       "description": "Set up Ice Lab video search, safely upload media, inspect timestamped results and retrieve clips."
+    },
+    {
+      "name": "viral-reels-orchestrator",
+      "path": "skills/viral-reels-orchestrator/SKILL.md",
+      "description": "Run the viral reels loop: discovery, two-video research, idea library, episode mining, editing and verification with recuts."
+    },
+    {
+      "name": "viral-reel-lookout",
+      "path": "skills/viral-reel-lookout/SKILL.md",
+      "description": "Find engineering, dev-tool and tech-founder Reels and TikToks worth studying and hand off two sourced references."
+    },
+    {
+      "name": "viral-video-editing",
+      "path": "skills/viral-video-editing/SKILL.md",
+      "description": "Study two viral references and accumulate sourced editing patterns and reusable idea cards."
+    },
+    {
+      "name": "viral-reel-editing",
+      "path": "skills/viral-reel-editing/SKILL.md",
+      "description": "Match researched ideas to a long recording and cut truthful, timestamped 30\u201390 second shorts."
+    },
+    {
+      "name": "viral-reel-verifier",
+      "path": "skills/viral-reel-verifier/SKILL.md",
+      "description": "Watch and listen to an edited short, return timestamped fixes, and recheck each revised render."
+    },
+    {
+      "name": "audio-repair-tools",
+      "path": "skills/audio-repair-tools/SKILL.md",
+      "description": "Pinned denoise, dereverb, speaker-balance and DNSMOS tools for repairing and scoring spoken audio."
+    },
+    {
+      "name": "core-media-tools",
+      "path": "skills/core-media-tools/SKILL.md",
+      "description": "Map the editing skills' phases onto Ice Lab Core's media tools, with fallbacks when a tool is absent."
     }
   ]
 }

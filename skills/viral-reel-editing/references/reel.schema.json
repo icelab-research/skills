@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reel.schema.json",
+  "title": "reel spec",
+  "description": "one file per reel version. the tools read it instead of a copied build script. existing edit-recipe.json and manifest.json files already fit: every field they share keeps its name.",
+  "type": "object",
+  "required": ["duration_frames", "cuts"],
+  "anyOf": [{ "required": ["fps"] }, { "required": ["output_fps"] }],
+  "properties": {
+    "title": { "type": "string" },
+    "episode": { "type": "string", "description": "canonical label, e.g. EP. 000" },
+    "version": { "type": "string", "pattern": "^v[0-9]+$" },
+    "fps": { "type": "number", "description": "output frame rate; every *_frame field uses this timebase" },
+    "output_fps": { "type": "number", "description": "same as fps; manifests use this name" },
+    "dimensions": {
+      "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2,
+      "default": [1080, 1920]
+    },
+    "duration_frames": { "type": "integer", "minimum": 1 },
+    "cuts": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_start_frame", "source_end_frame", "output_start_frame"],
+        "properties": {
+          "label": { "type": "string", "description": "editorial purpose: hook, context, payoff" },
+          "speaker": { "type": "string" },
+          "source_start_frame": { "type": "integer", "minimum": 0 },
+          "source_end_frame": { "type": "integer", "minimum": 1 },
+          "output_start_frame": { "type": "integer", "minimum": 0 },
+          "zoom": { "type": "number" },
+          "crop": {
+            "type": "object",
+            "required": ["x", "y", "width", "height"],
+            "properties": {
+              "x": { "type": "integer" }, "y": { "type": "integer" },
+              "width": { "type": "integer" }, "height": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "captions": {
+      "type": "object",
+      "description": "how reel_captions.py builds cues",
+      "properties": {
+        "transcript": { "type": "string", "description": "whisper-style json with segments[].words[] {word,start,end} in source seconds" },
+        "reviewed": { "type": "string", "description": "hand-corrected cues; replaces generated cues when present" },
+        "max_chars": { "type": "integer", "default": 60 },
+        "max_seconds": { "type": "number", "default": 3.0 },
+        "line_chars": { "type": "integer", "default": 35 },
+        "max_lines": { "type": "integer", "default": 2 }
+      }
+    },
+    "audio_target": {
+      "type": "object",
+      "description": "what reel_qa.py measures the render against. set it once per reel, not per script.",
+      "properties": {
+        "lufs": { "type": "number", "default": -14 },
+        "lufs_tolerance": { "type": "number", "default": 1.0 },
+        "true_peak": { "type": "number", "default": -1.0 }
+      }
+    },
+    "parent_render": { "type": "string", "description": "previous version; reel_qa.py reports whether audio is unchanged" }
+  }
+}

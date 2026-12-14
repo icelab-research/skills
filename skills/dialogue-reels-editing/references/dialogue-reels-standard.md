@@ -205,7 +205,7 @@ Mixing rules:
 
 ## 12. Vertical framing and safe zones
 
-- output 1080×1920 unless a platform requires otherwise
+- use 1080×1920 as the platform-layout reference unless another size is chosen; retain the source-resolution clean master under section 15
 - fill the frame without letterboxing or empty vertical gaps
 - keep eyes in the upper half and mouth clear of captions
 - use face tracking only as a starting point; check every cut manually
@@ -256,3 +256,16 @@ Mixing rules:
 - clean master, `.srt`, cover still, and platform render present
 - source timestamps and edit manifest included
 - first, middle, and final frames visually inspected at full and thumbnail size
+
+## 15. Source fidelity and clip size
+
+**Every short-form video file must be strictly under 1 GB (1,000,000,000 bytes).** Apply this per file to previews, clean masters, captioned versions and each platform variant. Preserve original recordings, editable timelines and separate lossless audio. Full episodes are outside this limit.
+
+- Default to high-quality H.264 MP4 with 48 kHz AAC and fast start. Render from original media or the full-quality timeline. Keep source frame rate, intended dimensions, caption readability and sync.
+- Measure the finished file in bytes after all audio, captions and metadata are muxed. Record the byte count and verify each variant independently. Recheck after any remux or revision.
+- If oversized, re-encode from the timeline with a two-pass video bitrate budget in bits/s of `floor(950000000 * 8 / duration_seconds) - total_audio_bits_per_second`. This reserves space for overhead. Lower the budget further and retry if needed. Never truncate the clip or silently reduce resolution or frame rate. If quality cannot be maintained, report the blocker and withhold the oversized file.
+
+- Preserve source resolution, frame rate, and color quality except for the intended platform crop. Never export from a lower-quality preview or proxy.
+- If resolution is poor, use the available Higgsfield MCP video-upscaling tool. Keep its result separate from the original and retain the original synchronized audio.
+- Before using the enhanced result, compare faces, text, motion, detail, and sync with the original. Check the final file size again. If Higgsfield is unavailable or quality checks fail, report the unresolved issue.
+- Deliver studio-quality audio verified by listening to the actual export. Follow the audio cleanup and verification guidance; loudness measurements alone do not establish quality.
